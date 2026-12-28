@@ -10,4 +10,4 @@ Document supported and tested versions separately from any per-device history. S
 
 ## Checks
 
-Run `mise run check` before opening a pull request. It covers Go formatting, module verification, vet, vulnerability checks, tests, builds, Terraform formatting, and generated documentation.
+Run `mise run check:finish` before opening a pull request. It covers Go formatting, module verification, vet, vulnerability checks, tests, builds, Terraform formatting, and generated documentation.
