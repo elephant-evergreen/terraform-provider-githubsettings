@@ -16,7 +16,7 @@ Follow [Import a policy in Terraform Registry](https://registry.terraform.io/pro
 
 ## Development
 
-Run `mise run check` for formatting, tests, vulnerability checks, builds, and generated documentation. Commit updated documentation when the generator changes `docs/`.
+Run `mise run check` while developing for formatting, module verification, vet, and tests. Run `mise run check:finish` before pushing or publishing for vulnerability checks, builds, Terraform formatting, and generated documentation. Commit updated documentation when the generator changes `docs/`.
 
 ## Release
 
